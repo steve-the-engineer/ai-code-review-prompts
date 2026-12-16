@@ -11,10 +11,10 @@
 
 ## Style & Structure
 
-- PEP 8 enforced via `ruff`. Max line length: 120. Target: `py313`.
+- PEP 8 enforced via `ruff`. Max line length: 140. Target: `py313`.
 - Naming: No single-letter variable names. Use descriptive names that convey intent (e.g., `result` not `r`, `directory` not `d`).
 - Trailing commas in all multi-line structures.
-- Absolute imports only. No wildcard imports. No unused imports.
+- Absolute imports only. No wildcard imports (except for a purely constants file). No unused imports.
 - Remove dead code — no commented-out blocks, no `TODO` without a linked issue.
 - Project layout: source in `src/<package>/`, tests in `tests/` mirroring `src`, shared fixtures in `conftest.py`.
 
@@ -91,7 +91,7 @@
 
 ```toml
 [tool.ruff]
-line-length = 120
+line-length = 140
 target-version = "py313"
 
 [tool.ruff.lint]
@@ -114,4 +114,4 @@ warn_return_any = true
 
 ## Reference
 
-Library-specific patterns and gotchas: see `library-guidelines.md`
+Library-specific patterns and gotchas: see `Programming/ai-code-review-prompts/python/library-guidelines.md`

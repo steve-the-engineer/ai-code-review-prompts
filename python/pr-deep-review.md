@@ -3,8 +3,8 @@
 Review PR #{number} using the phased workflow below. Do not skip phases. Do not start the next phase until I say so.
 
 **Reference files** — load these before starting and use them as the standard for Phase 3:
-- `best-practices.md` — coding conventions, style, testing, error handling
-- `library-guidelines.md` — library-specific patterns and gotchas (requests, etc.)
+- `Programming/ai-code-review-prompts/python/best-practices.md` — coding conventions, style, testing, error handling
+- `Programming/ai-code-review-prompts/python/library-guidelines.md` — library-specific patterns and gotchas (requests, etc.)
 
 ---
 
@@ -55,7 +55,7 @@ This is the most important section. For every test, answer:
 
 ### 3c. Python Best Practices
 
-Check against **`best-practices.md`** and **`library-guidelines.md`**. Key areas:
+Check against **`Programming/ai-code-review-prompts/python/best-practices.md`** and **`Programming/ai-code-review-prompts/python/library-guidelines.md`**. Key areas:
 
 - Type hints: modern 3.13 syntax (`list[str]`, `X | None`), no legacy `typing` imports
 - Functions: ≤20 lines, return early, keyword-only args for 3+ params
@@ -65,7 +65,7 @@ Check against **`best-practices.md`** and **`library-guidelines.md`**. Key areas
 - `pathlib.Path` over string manipulation for filesystem ops
 - Proper use of pytest idioms: fixtures, parametrize, `tmp_path`, `monkeypatch`
 - Mock at boundaries only, never internal implementation
-- Library usage: check `library-guidelines.md` for any libraries used in the PR (e.g., requests timeout enforcement, session patterns)
+- Library usage: check `Programming/ai-code-review-prompts/python/library-guidelines.md` for any libraries used in the PR (e.g., requests timeout enforcement, session patterns)
 
 ### 3d. Devil's Advocate
 

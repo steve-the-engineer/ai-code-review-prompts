@@ -1,10 +1,10 @@
 # Python Self Code Review
 
-Review my uncommitted changes (or the files I point you to) as if you are a **chief programmer** and a **chief architect** reviewing my code before I open a PR. Be blunt. I want to catch problems before a reviewer does.
+Review this branch to dev as if you are a **chief programmer** and a **chief architect** reviewing my code before I open a PR. Be blunt. I want to catch problems before a reviewer does.
 
 **Reference files** — load these before starting and use them as the standard:
-- `best-practices.md` — coding conventions, style, testing, error handling
-- `library-guidelines.md` — library-specific patterns and gotchas (requests, etc.)
+- `Programming/ai-code-review-prompts/python/best-practices.md` — coding conventions, style, testing, error handling
+- `Programming/ai-code-review-prompts/python/library-guidelines.md` — library-specific patterns and gotchas (requests, etc.)
 
 ---
 
@@ -34,7 +34,7 @@ Present findings. **Stop and wait** for me to confirm before moving on.
 
 ## Step 3 — Standards Check
 
-Check against **`best-practices.md`** and **`library-guidelines.md`**:
+Check against **`Programming/ai-code-review-prompts/python/best-practices.md`** and **`Programming/ai-code-review-prompts/python/library-guidelines.md`**:
 
 - Type hints: modern syntax, no legacy `typing` imports
 - Functions: ≤20 lines, return early, keyword-only args for 3+ params
@@ -43,7 +43,7 @@ Check against **`best-practices.md`** and **`library-guidelines.md`**:
 - Logging: lazy formatting, no f-strings in log calls, no `print()`
 - `pathlib.Path` over string manipulation
 - pytest idioms: fixtures, parametrize, mock at boundaries only
-- Library usage: check `library-guidelines.md` for any libraries touched
+- Library usage: check `Programming/ai-code-review-prompts/python/library-guidelines.md` for any libraries touched
 - No dead code, no TODOs without linked issues, no commented-out blocks
 
 Present findings. **Stop and wait** for me to confirm before moving on.
